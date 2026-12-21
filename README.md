@@ -16,6 +16,7 @@ A curated list of Model Context Protocol (MCP) servers for network infrastructur
   - [Juniper](#juniper)
   - [Cisco](#cisco)
   - [Arista](#arista)
+  - [MikroTik](#mikrotik)
 - [Multi-Vendor MCP Servers](#multi-vendor-mcp-servers)
 - [Observability and Monitoring](#observability-and-monitoring)
 - [Wireless and Campus](#wireless-and-campus)
@@ -209,6 +210,26 @@ MCP server for Arista CloudVision network management platform.
 
 **Resources:**
 - [AI Engineer's Guide to Arista CloudVision MCP Server](https://skywork.ai/skypage/en/arista-cloudvision-network-automation/1981594259663417344)
+
+---
+
+### MikroTik
+
+#### MikroTik MCP
+
+Community-maintained MCP server for MikroTik RouterOS. Runs on Bun and connects to routers over SSH by default.
+
+| Attribute | Details |
+|-----------|---------|
+| **Repository** | [mikrotik-mcp/mikrotik-mcp](https://github.com/mikrotik-mcp/mikrotik-mcp) |
+| **Maintainer** | mikrotik-mcp (Community) |
+| **License** | MIT |
+| **Documentation** | [MikroTik MCP documentation](https://mikrotik-mcp.usestrict.dev/docs) |
+
+**Features:**
+- Inspect routes and interfaces across multiple routers.
+- Compare configuration snapshots before and after a change.
+- Test firewall rules against an offline RouterOS export. For example, check whether a new SSH login would be blocked while an established session still matches an accept rule.
 
 ---
 
