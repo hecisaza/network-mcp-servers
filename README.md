@@ -111,6 +111,29 @@ Official hosted MCP server for the Juniper Mist cloud — no local install requi
 
 ---
 
+#### rustjunosmcp (Community)
+
+Async Rust MCP server for Juniper Junos and SRX firewalls, built on `rustnetconf`.
+
+| Attribute | Details |
+|-----------|---------|
+| **Repository** | [github.com/mechubsec/rustjunosmcp](https://github.com/mechubsec/rustjunosmcp) |
+| **Maintainer** | mechubsec (Community) |
+| **Protocol** | NETCONF over SSH |
+| **Framework** | Rust (`rustnetconf` / `mecmcp`) |
+| **License** | MIT |
+
+**Features:**
+- Dedicated Junos and SRX firewall security workflows
+- Compatible with the `devices.json` inventory format used by Juniper's official server
+- Per-token device and tool scopes (RBAC)
+- Audit logging and guarded configuration change-control workflows
+
+**Resources:**
+- [mechub Project Site](https://mechub.org/)
+
+---
+
 ### Cisco
 
 #### Cisco Catalyst Center MCP Server
@@ -365,6 +388,24 @@ Community MCP servers for Palo Alto Networks firewalls.
 
 ---
 
+### rustpanosmcp (Community)
+
+Async Rust MCP server for Palo Alto Networks PAN-OS firewalls with guarded candidate-config workflows.
+
+| Attribute | Details |
+|-----------|---------|
+| **Repository** | [github.com/mechubsec/rustpanosmcp](https://github.com/mechubsec/rustpanosmcp) |
+| **Maintainer** | mechubsec (Community) |
+| **Framework** | Rust (`mecmcp`) |
+| **License** | MIT |
+
+**Features:**
+- Bearer-token authentication with per-token device and tool scopes
+- Guarded candidate-config lifecycle for safe firewall changes
+- Self-hosted, offline-capable deployment with no mandatory SaaS
+
+---
+
 ### Fortinet Embedded MCP (FortiWeb / FortiManager)
 
 Fortinet ships MCP capability inside its products rather than as a sidecar server.
@@ -547,6 +588,22 @@ Meraki, NetBox, Catalyst Center, IOS XE (SSH), ThousandEyes, ISE, Splunk, Promet
 
 **Resources:**
 - [Network MCP Docker Suite - Cisco Switzerland Technology Blog](https://gblogs.cisco.com/ch-tech/network-mcp-docker-suite/)
+
+---
+
+### mechub MCP Server Suite
+
+Open-source, self-hosted Rust MCP server family built on a shared `mecmcp` library for firewall and network-security automation.
+
+| Attribute | Details |
+|-----------|---------|
+| **Website** | [mechub.org](https://mechub.org/) |
+| **Repository** | [github.com/mechubsec](https://github.com/mechubsec) |
+| **Maintainer** | mechubsec (Community) |
+| **License** | MIT |
+
+**Included servers:**
+Junos/SRX (`rustjunosmcp`), Palo Alto PAN-OS (`rustpanosmcp`), Juniper Mist (`rustmistmcp`), Security Director Cloud (`rustsdcmcp`), UniFi Network (`rustunifimcp`), Proxmox VE (`rustproxmoxmcp`)
 
 ---
 
