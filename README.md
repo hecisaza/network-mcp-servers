@@ -349,6 +349,18 @@ Community server combining Juniper Mist, Aruba Central, and HPE GreenLake in one
 | **Repository** | [github.com/nowireless4u/hpe-networking-mcp](https://github.com/nowireless4u/hpe-networking-mcp) |
 | **Maintainer** | nowireless4u (Community) |
 
+### probectl MCP Server (Official)
+
+An operator can query network flows and see which measurements contributed to an incident.
+
+| Attribute | Details |
+|-----------|---------|
+| **Repository** | [github.com/ctlplne/probectl](https://github.com/ctlplne/probectl) |
+| **Maintainer** | ctlplne studio |
+| **Documentation** | [Transports, setup and tool permissions](https://github.com/ctlplne/probectl/blob/v0.7.10/docs/mcp.md) |
+| **Transport** | stdio or HTTP over TLS |
+| **License** | BUSL-1.1 core with paid editions |
+
 ---
 
 ## Security and Firewalls
