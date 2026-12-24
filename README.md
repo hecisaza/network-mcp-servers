@@ -377,6 +377,19 @@ Fortinet ships MCP capability inside its products rather than as a sidecar serve
 
 ---
 
+### Forti Intelligence (Community)
+
+Self-hosted, read-only MCP server for tracing connections across FortiGate firewalls.
+
+| Attribute | Details |
+|-----------|---------|
+| **Repository** | [github.com/synit-io/forti-intelligence](https://github.com/synit-io/forti-intelligence) |
+| **Maintainer** | synit-io (Community) |
+| **Platforms** | FortiManager, with optional FortiAnalyzer for traffic logs |
+| **Features** | Compare policies and routes with live sessions, trace address and port changes through NAT, and correlate logs across firewalls. |
+
+---
+
 ## Data Center
 
 ### Nexus Dashboard MCP Server
